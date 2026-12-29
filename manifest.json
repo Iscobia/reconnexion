@@ -1,7 +1,7 @@
 {
-  "name": "Test - Défis quotidiens et Supports d'apprentissages",
-  "short_name": "TEST",
-  "description": "Défis quotidiens sur l'alimentation consciente, le retour à Soi par le corps et l'utilisation de son inconscient comme un Allié",
+  "name": "RECONNEXION - Défis quotidiens et Supports d'apprentissages",
+  "short_name": "RECONNEXION",
+  "description": "Défis quotidiens, support d'apprentissage et exercices pour mieux s'approprier son corps et ses choix.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -16,8 +16,8 @@
       "purpose": "any maskable"
     },
     {
-      "src": "./core/assets/icons/FONDATION-512.png",
-      "sizes": "512x512",
+      "src": "./core/assets/icons/RECONNEXION-logo.png",
+      "sizes": "418x418",
       "type": "image/png",
       "purpose": "any maskable"
     }
