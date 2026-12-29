@@ -2461,13 +2461,19 @@ function renderNotesJournal(selectedDay = null, shouldFocus = false) {
       event.preventDefault();
       deferredPrompt = event;
       installButton.style.display = 'block';
-      const footer = document.querySelector('.app-footer');
-      if (footer) {
-        const footerContent = footer.querySelector('.footer-content');
-        if (footerContent) {
-          footer.insertBefore(installButton, footerContent);
-        } else {
-          footer.prepend(installButton);
+      const programSelector = document.getElementById('program-selector');
+      if (programSelector) {
+        installButton.style.margin = '8px auto 24px';
+        programSelector.insertAdjacentElement('afterend', installButton);
+      } else {
+        const footer = document.querySelector('.app-footer');
+        if (footer) {
+          const footerContent = footer.querySelector('.footer-content');
+          if (footerContent) {
+            footer.insertBefore(installButton, footerContent);
+          } else {
+            footer.prepend(installButton);
+          }
         }
       }
     });
